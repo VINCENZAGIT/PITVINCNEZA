@@ -1,0 +1,20 @@
+Preferências do banco: Array
+(
+    [id] => 25
+    [usuario_id] => 15
+    [emails_promocionais] => 1
+    [tipos_email] => ["ofertas", "novidades"]
+)
+
+emails_promocionais value: 1
+tipos_email raw: ["ofertas", "novidades"]
+Preferências do banco: Array
+(
+    [id] => 25
+    [usuario_id] => 15
+    [emails_promocionais] => 1
+    [tipos_email] => ["ofertas", "novidades"]
+)
+
+emails_promocionais value: 1
+tipos_email raw: ["ofertas", "novidades"]
